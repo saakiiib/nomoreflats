@@ -153,15 +153,16 @@ class AreaData
         return $html;
     }
 
-    /** Detailed area cards further down the homepage. */
+    /** Detailed area cards further down the homepage (clickable). */
     public static function masterCardsHtml(): string
     {
         $html = '';
         foreach (self::areas() as $area) {
             $postcode = $area['postcode'] ? '<div class="area-master-postcode">Postcodes: ' . e($area['postcode']) . '</div>' : '';
-            $html .= '<article class="area-master-card reveal"><div class="area-master-meta">'
+            $html .= '<a class="area-master-card reveal" href="' . e($area['url']) . '"><div class="area-master-meta">'
                 . e($area['county']) . ' · ' . e($area['band']) . '</div><h3>' . e($area['name']) . '</h3>'
-                . '<p>' . e($area['blurb']) . '</p>' . $postcode . '</article>';
+                . '<p>' . e($area['blurb']) . '</p>' . $postcode
+                . '<span class="area-master-link">View ' . e($area['name']) . ' →</span></a>';
         }
         return $html;
     }

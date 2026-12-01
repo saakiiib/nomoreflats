@@ -135,6 +135,22 @@
 
     
     </header>
+<div id="nmfFade" class="nmf-fade" role="status" aria-live="polite">
+  <span class="nmf-fade-icon">⚠️</span>
+  <span>We don't work on live motorways. Please get towed to the next junction or service station — we'll come out to you and sort your tyre.</span>
+  <button type="button" class="nmf-fade-close" id="nmfFadeClose" aria-label="Close">×</button>
+</div>
+<script>
+(function(){
+  var el=document.getElementById('nmfFade');
+  if(!el) return;
+  requestAnimationFrame(function(){el.classList.add('is-visible');});
+  function close(){el.classList.remove('is-visible');el.classList.add('is-hidden');}
+  var btn=document.getElementById('nmfFadeClose');
+  if(btn)btn.addEventListener('click',close);
+  setTimeout(close,5000);
+})();
+</script>
     
     
     
