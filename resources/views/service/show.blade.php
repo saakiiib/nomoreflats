@@ -54,6 +54,6 @@
 
 @include('partials.footer')
 @include('partials.cta')
-<script>window.addEventListener('DOMContentLoaded',function(){var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('show')})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)});setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<window.innerHeight+100)el.classList.add('show')})},300)});</script>
+<script>(function(){var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('show')})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)});setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<window.innerHeight+100)el.classList.add('show')})},300);})();</script>
 </body>
 </html>
