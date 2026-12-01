@@ -29,7 +29,7 @@
 
 <main>
 <section class="svc-hero"><div class="svc-wrap svc-hero-grid">
-  <div class="svc-hero-copy">
+  <div class="svc-hero-copy reveal">
     <span class="svc-pill">Service · Available 24/7</span>
     <h1>{{ $page->title }}</h1>
     <p>{{ $page->short_description }}</p>
@@ -39,10 +39,10 @@
     </div>
     <p class="svc-small">Availability, call-out fees and total prices are confirmed before dispatch.</p>
   </div>
-  <div class="svc-hero-media"><img src="{{ $imgUrl }}" alt="{{ $page->image_alt ?: $page->title }}" loading="eager"></div>
+  <div class="svc-hero-media reveal"><img src="{{ $imgUrl }}" alt="{{ $page->image_alt ?: $page->title }}" loading="eager"></div>
 </div></section>
 
-<section class="svc-wrap svc-section">
+<section class="svc-wrap svc-section reveal">
   <span class="svc-pill">What we do</span>
   <h2>{{ $page->title }} at your location</h2>
   <div class="svc-details">{!! nl2br(e($page->details)) !!}</div>
@@ -54,5 +54,6 @@
 
 @include('partials.footer')
 @include('partials.cta')
+<script>window.addEventListener('DOMContentLoaded',function(){var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('show')})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)});setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<window.innerHeight+100)el.classList.add('show')})},300)});</script>
 </body>
 </html>

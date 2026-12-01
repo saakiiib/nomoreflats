@@ -6,7 +6,7 @@
     ? 'Based in Chesterfield and covering '.$area.' and surrounding areas. Call or WhatsApp to confirm availability and pricing.'
     : 'Based in Chesterfield and covering Sheffield, Dronfield, Nottingham, Derby, Mansfield, South Yorkshire, Matlock, Buxton, Bolsover, Alfreton, Sutton in Ashfield and Worksop.';
 @endphp
-<section class="need-help"><div class="container need-help-box">
+<section class="need-help"><div class="container need-help-box reveal">
   <div class="need-icon">☎</div>
   <div><span>Need Help Now?</span><h2>We’re Available 24/7</h2><p>{{ $coverage }}</p></div>
   <div class="need-buttons">
