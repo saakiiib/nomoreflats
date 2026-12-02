@@ -1,3 +1,13 @@
+<section class="footer-trust-strip" aria-label="Why choose No More Flats">
+  <div class="container footer-trust-grid">
+    <span>✓ 24/7 Emergency Service</span>
+    <span>✓ Fully Mobile Fitting</span>
+    <span>✓ Budget &amp; Premium Tyres</span>
+    <span>✓ Professional Equipment</span>
+    <span>✓ Same Day Response</span>
+    <span>✓ Fully Insured</span>
+  </div>
+</section>
 <footer class="landing-footer" id="contact">
   <div class="container">
     <div class="landing-footer-grid">
