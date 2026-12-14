@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="business-profile-verification" content="iEQRJOtVtHyVRHajBOJFvwa_gFxkFQ-LNL2jvhAQ4v4">
 <title>{{ $page->meta_title ?: $page->title }}</title>
 <meta name="description" content="{{ $page->meta_description ?: $page->short_description }}">
 <meta name="robots" content="{{ $page->indexable ? 'index,follow' : 'noindex,follow' }}">
